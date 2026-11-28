@@ -203,16 +203,6 @@
       "ext": ""
     },
     {
-      "key": "fhapi9.com",
-      "name": "🔞番号资源",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "apilsbzy1.com",
       "name": "🔞老色逼",
       "type": 1,
@@ -527,16 +517,6 @@
       "name": "百花资源站",
       "type": 1,
       "api": "https://bhziyuan.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "ys.cxkjg.cn",
-      "name": "🌟 创享影视 私人影视库全量",
-      "type": 1,
-      "api": "http://ys.cxkjg.cn/api/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
