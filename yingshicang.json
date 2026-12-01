@@ -227,15 +227,6 @@
       "filterable": 1
     },
     {
-      "key": "乐播",
-      "name": "乐播",
-      "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "番号资源",
       "name": "番号资源",
       "type": 1,
@@ -389,15 +380,6 @@
       "filterable": 1
     },
     {
-      "key": "滴滴资源",
-      "name": "滴滴资源",
-      "type": 1,
-      "api": "https://didizy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "桃花资源",
       "name": "桃花资源",
       "type": 1,
@@ -425,15 +407,6 @@
       "filterable": 1
     },
     {
-      "key": "豆豆资源",
-      "name": "豆豆资源",
-      "type": 1,
-      "api": "https://doudouzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "鸡坤",
       "name": "鸡坤",
       "type": 1,
@@ -456,15 +429,6 @@
       "name": "黄仓",
       "type": 1,
       "api": "https://hsckzy.xyz/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "搜AV资源",
-      "name": "搜AV资源",
-      "type": 1,
-      "api": "https://api.souavzyw.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
