@@ -3,26 +3,6 @@
   "wallpaper": "",
   "sites": [
     {
-      "key": "mtzy.me",
-      "name": "🎬茅台资源",
-      "type": 1,
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://mtzy.me"
-    },
-    {
-      "key": "www.maoyanzy.com",
-      "name": "🎬猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.maoyanzy.com"
-    },
-    {
       "key": "360zy.com",
       "name": "🎬360 资源",
       "type": 1,
@@ -31,16 +11,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://360zy.com"
-    },
-    {
-      "key": "jszyapi.com",
-      "name": "🎬极速资源",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jszyapi.com"
     },
     {
       "key": "www.moduzy.net",
