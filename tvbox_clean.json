@@ -3,6 +3,16 @@
   "wallpaper": "",
   "sites": [
     {
+      "key": "360zy.com",
+      "name": "🎬360 资源",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://360zy.com"
+    },
+    {
       "key": "www.moduzy.net",
       "name": "🎬魔都资源",
       "type": 1,
@@ -41,6 +51,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://wujinzy.com"
+    },
+    {
+      "key": "jinyingzy.com",
+      "name": "🎬金鹰点播",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jinyingzy.com"
     },
     {
       "key": "api.ukuapi88.com",
