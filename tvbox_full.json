@@ -173,16 +173,6 @@
       "ext": ""
     },
     {
-      "key": "fhapi9.com",
-      "name": "🔞番号资源",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "apilsbzy1.com",
       "name": "🔞老色逼",
       "type": 1,
@@ -413,6 +403,16 @@
       "ext": "https://fqzy.me/api.php/provide/vod/"
     },
     {
+      "key": "msnii.com",
+      "name": "🔞美少女",
+      "type": 1,
+      "api": "https://www.msnii.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.msnii.com/api/json.php"
+    },
+    {
       "key": "pgxdy.com",
       "name": "🔞黄av",
       "type": 1,
@@ -421,6 +421,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+      "key": "gdlsp.com",
+      "name": "🔞香X儿",
+      "type": 1,
+      "api": "https://www.gdlsp.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.gdlsp.com/api/json.php"
     },
     {
       "key": "tyyszy.com",
