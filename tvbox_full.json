@@ -3,6 +3,26 @@
   "wallpaper": "",
   "sites": [
     {
+      "key": "mtzy.me",
+      "name": "🎬茅台资源",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://mtzy.me"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "name": "🎬猫眼资源",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.maoyanzy.com"
+    },
+    {
       "key": "360zy.com",
       "name": "🎬360 资源",
       "type": 1,
@@ -11,6 +31,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://360zy.com"
+    },
+    {
+      "key": "jszyapi.com",
+      "name": "🎬极速资源",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jszyapi.com"
     },
     {
       "key": "www.moduzy.net",
@@ -173,16 +203,6 @@
       "ext": ""
     },
     {
-      "key": "fhapi9.com",
-      "name": "🔞番号资源",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "apilsbzy1.com",
       "name": "🔞老色逼",
       "type": 1,
@@ -323,6 +343,16 @@
       "ext": "https://www.kxgav.com"
     },
     {
+      "key": "xrbsp.com",
+      "name": "🔞X水机",
+      "type": 1,
+      "api": "https://www.xrbsp.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.xrbsp.com"
+    },
+    {
       "key": "json.xingba222.com",
       "name": "🔞杏吧资源2",
       "type": 1,
@@ -331,6 +361,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://json.xingba222.com"
+    },
+    {
+      "key": "hsckzy888.com",
+      "name": "🔞黄色仓库2",
+      "type": 1,
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://hsckzy888.com"
     },
     {
       "key": "jipinvip1.com",
@@ -371,6 +411,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://tyyszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "name": "🔞爱奇艺",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://iqiyizyapi.com/api.php/provide/vod"
     },
     {
       "key": "apiyutu.com",
@@ -421,6 +471,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+      "key": "gdlsp.com",
+      "name": "🔞香X儿",
+      "type": 1,
+      "api": "https://www.gdlsp.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.gdlsp.com/api/json.php"
     },
     {
       "key": "tyyszy.com",
