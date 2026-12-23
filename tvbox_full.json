@@ -463,6 +463,16 @@
       "ext": "https://fqzy.me/api.php/provide/vod/"
     },
     {
+      "key": "msnii.com",
+      "name": "🔞美少女",
+      "type": 1,
+      "api": "https://www.msnii.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.msnii.com/api/json.php"
+    },
+    {
       "key": "pgxdy.com",
       "name": "🔞黄av",
       "type": 1,
