@@ -223,16 +223,6 @@
       "ext": ""
     },
     {
-      "key": "xiaojizy.live",
-      "name": "🔞小鸡资源",
-      "type": 1,
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "hsckzy.xyz",
       "name": "🔞黄色仓库",
       "type": 1,
