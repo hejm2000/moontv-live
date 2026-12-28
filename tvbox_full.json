@@ -143,26 +143,6 @@
       "ext": "https://www.haohuazy.com"
     },
     {
-      "key": "bdzy1.com",
-      "name": "🎬百度云zy",
-      "type": 1,
-      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://bdzy1.com"
-    },
-    {
-      "key": "lovedan.net",
-      "name": "🎬艾旦影视",
-      "type": 1,
-      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://lovedan.net"
-    },
-    {
       "key": "wujinzy.com",
       "name": "🎬无尽影视",
       "type": 1,
@@ -217,6 +197,16 @@
       "name": "🔞老色逼",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "xiaojizy.live",
+      "name": "🔞小鸡资源",
+      "type": 1,
+      "api": "https://api.xiaojizy.live/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -361,6 +351,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://json.xingba222.com"
+    },
+    {
+      "key": "hsckzy888.com",
+      "name": "🔞黄色仓库2",
+      "type": 1,
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://hsckzy888.com"
     },
     {
       "key": "jipinvip1.com",
