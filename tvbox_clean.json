@@ -143,6 +143,16 @@
       "ext": "https://www.haohuazy.com"
     },
     {
+      "key": "bdzy1.com",
+      "name": "🎬百度云zy",
+      "type": 1,
+      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://bdzy1.com"
+    },
+    {
       "key": "wujinzy.com",
       "name": "🎬无尽影视",
       "type": 1,
