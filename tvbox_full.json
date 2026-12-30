@@ -343,16 +343,6 @@
       "ext": ""
     },
     {
-      "key": "kxgav.com",
-      "name": "🔞白嫖资源",
-      "type": 1,
-      "api": "https://www.kxgav.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.kxgav.com"
-    },
-    {
       "key": "xrbsp.com",
       "name": "🔞X水机",
       "type": 1,
