@@ -263,16 +263,6 @@
       "ext": ""
     },
     {
-      "key": "slapibf.com",
-      "name": "🔞森林资源",
-      "type": 1,
-      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "didizy.com",
       "name": "🔞滴滴资源",
       "type": 1,
@@ -343,6 +333,16 @@
       "ext": ""
     },
     {
+      "key": "kxgav.com",
+      "name": "🔞白嫖资源",
+      "type": 1,
+      "api": "https://www.kxgav.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.kxgav.com"
+    },
+    {
       "key": "xrbsp.com",
       "name": "🔞X水机",
       "type": 1,
@@ -371,16 +371,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://hsckzy888.com"
-    },
-    {
-      "key": "jipinvip1.com",
-      "name": "🔞新极品",
-      "type": 1,
-      "api": "https://jipinvip1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jipinvip1.com/api.php/provide/vod/"
     },
     {
       "key": "zuidazy.me",
